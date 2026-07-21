@@ -1,0 +1,715 @@
+/* ---------------general styles----------------- */
+:root{
+    --mainColor:#722ED1;
+    --mainColorTransparent:#F9F0FF;
+}
+*{
+    box-sizing: border-box;
+}
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+    width: 80%;
+    margin:0 auto ;
+}
+/* -------------------start header style--------------------- */
+header{
+    padding: 20px 0;
+    font-size: 14px;
+    background-color: transparent;
+}
+header nav{
+    display: flex;
+    justify-content: space-between;
+}
+header nav .menu ul{
+    list-style: none;
+    display: flex;
+}
+
+header nav .menu ul li{
+    margin: 0 18px;
+}
+header nav .menu ul li a{
+    text-decoration: none;
+    color: #000000;
+}
+header nav .menu ul li  .start-btn{
+    padding: 10px 50px;
+    border:1px solid var(--mainColor);
+    color: var(--mainColor);
+    background-color: transparent;
+    border-radius: 50px;
+    -webkit-border-radius: 50px;
+    -moz-border-radius: 50px;
+    -ms-border-radius: 50px;
+    -o-border-radius: 50px;
+    transition: all 0.4s ease;
+    -webkit-transition: all 0.4s ease;
+    -moz-transition: all 0.4s ease;
+    -ms-transition: all 0.4s ease;
+    -o-transition: all 0.4s ease;
+}
+header nav .menu ul  .start-btn:hover{
+    background-color: var(--mainColor);
+    color: #fff;
+}
+
+header nav .menu ul li select{
+    outline: none;
+    border: none;
+}
+.menubtn{
+    display: none;
+}
+nav .logo{
+    width: 48px;
+    height: 48px;
+}
+nav .logo img{
+    width: 100%;
+    height: 100%;
+    display: block;
+
+}
+/* ----------------------end header style--------------------- */
+
+/* -------------------start main style--------------------- */
+
+main{
+    overflow: hidden;
+}
+
+/* -------------------start hero style--------------------- */
+.hero{
+    padding: 120px 0;
+    background-image: linear-gradient(to bottom,#FFFFFF,#E2F1FF);
+}
+.in-hero {
+    display: flex;
+    flex-wrap: wrap;
+
+}
+.col-6{
+    width: 50%;
+}
+
+.left-hero-side{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.left-hero-side .version{
+    background-color: var(--mainColorTransparent);
+    width: 256px;
+    height: 40px;
+    border-radius: 50px;
+    -webkit-border-radius: 50px;
+    -moz-border-radius: 50px;
+    -ms-border-radius: 50px;
+    -o-border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--mainColor);
+}
+.left-hero-side .version a{
+    color: var(--mainColor);
+}
+.left-hero-side .version i{
+    margin-right: 10px;
+}
+.left-hero-side h1{
+    font-size: 48px;
+}
+.left-hero-side p,
+.left-hero-side h1{
+  margin: 0;
+  margin-top: 10px;
+}
+.left-hero-side .left-side-info{
+    color: #8989A2;
+    font-size: 16px;
+}
+.hero-btns{
+    margin-top: 50px;
+}
+.hero-btns .start-free-btn{
+    text-decoration: none;
+    color: #fff;
+    background-color: var(--mainColor);
+    padding: 10px 30px;
+    font-size: 14px;
+    border-radius: 50px;
+    -webkit-border-radius: 50px;
+    -moz-border-radius: 50px;
+    -ms-border-radius: 50px;
+    -o-border-radius: 50px;
+    transition: all 0.4s ease;
+    -webkit-transition: all 0.4s ease;
+    -moz-transition: all 0.4s ease;
+    -ms-transition: all 0.4s ease;
+    -o-transition: all 0.4s ease;
+    box-shadow: 0 2px 2px #70707055;
+}
+.hero-btns .start-free-btn:hover{
+     background-color: #6612db;
+}
+.hero-btns .learn-more-btn{
+    text-decoration: none;
+    color: #000000;
+    background-color: #fff;
+    padding: 10px 30px;
+    font-size: 14px;
+    border-radius: 50px;
+    -webkit-border-radius: 50px;
+    -moz-border-radius: 50px;
+    -ms-border-radius: 50px;
+    -o-border-radius: 50px;
+    margin-left: 10px;
+}
+.right-hero-side {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.right-img{
+    width: 80%;
+    height: 90%;
+}
+.right-hero-side .right-img img{
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+/* -------------------end hero style--------------------- */
+/* -------------------start empty section style--------------------- */
+.emptySection{
+    width: 100%;
+    height: 100px;
+    background-color: white;
+    margin-top: -60px;
+    transform: rotate(-3deg);
+    -webkit-transform: rotate(-3deg);
+    -moz-transform: rotate(-3deg);
+    -ms-transform: rotate(-3deg);
+    -o-transform: rotate(-3deg);
+    overflow: hidden;
+}
+/* -------------------end empty section style--------------------- */
+/* -------------------start Why Qubly section style--------------------- */
+.WhyQubly{
+ padding: 60px 0;
+}
+.why-Qubly-header{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+}
+.why-Qubly-header .WhyQubly-head{
+    color: var(--mainColor);
+    background-color: var(--mainColorTransparent);
+    padding: 5px 5px;
+    border-radius: 50px;
+    -webkit-border-radius: 50px;
+    -moz-border-radius: 50px;
+    -ms-border-radius: 50px;
+    -o-border-radius: 50px;
+    font-weight: 200;
+}
+
+.why-Qubly-header .WhyQubly-title{
+    font-size: 36px;
+    font-weight: bold;
+}
+.why-Qubly-header .WhyQubly-info{
+    color: #8989A2;
+    font-size: 16px;
+    text-align: center;
+}
+.why-Qubly-flex{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+.why-Qubly-flex div{
+    width: 300px;
+}
+.why-Qubly-flex div .icon{
+    color: #1890FF;
+    background-color: #E6F7FF;
+    padding: 10px 10px;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+}
+
+.why-Qubly-flex div  .flex-info{
+    color: #8989A2;
+    font-size: 16px;
+}
+/* -------------------end Why Qubly section style--------------------- */
+/* -------------------start for product team section style--------------------- */
+.for-product-team{
+    margin-top: 50px;
+
+}
+.for-product-team .container{
+    display: flex;
+    flex-wrap: wrap;
+}
+.product-logos img{
+    height:435px;
+    width: 376px ;
+   display: block;
+   object-fit: cover;
+}
+.product-info {
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+}
+.product-head{
+    background-color: var(--mainColorTransparent);
+    width: 224px;
+    height: 40px;
+    border-radius: 50px;
+    -webkit-border-radius: 50px;
+    -moz-border-radius: 50px;
+    -ms-border-radius: 50px;
+    -o-border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--mainColor);
+    font-size: 16px;
+}
+.product-head i{
+    margin-right: 10px;
+}
+.product-info .product-info-paragraf{
+    margin-top: 30px;
+    color: #8989A2;
+}
+/* -------------------end for product team section style--------------------- */
+/* -------------------start For Engineering Teams section style--------------------- */
+.data-title{
+    font-size: 36px !important;
+    margin-top: 40px !important;
+}
+.EngineeringTeams{
+    margin-top: 100px;
+}
+/* -------------------end for Engineering Teams section style--------------------- */
+/* -------------------start Testimonial section style--------------------- */
+.Testimonial{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 100px;
+    padding: 100px 0;
+    text-align: center;
+    position: relative;
+}
+.Testimonial-paragraph{
+    font-size:21px ;
+    color: #707070;
+    width: 60%;
+    margin: auto;
+}
+.profile{
+    width: 200px;
+    margin:50px auto;
+   
+}
+.profile .prof-img{
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+.bg-rotate{
+    width: 120%;
+    height: 100%;
+    margin-left: -10%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-image: linear-gradient(to left,#E2F1FF,#F9F0FF);
+    z-index: -1;
+    transform: rotate(-3deg);
+    -webkit-transform: rotate(-3deg);
+    -moz-transform: rotate(-3deg);
+    -ms-transform: rotate(-3deg);
+    -o-transform: rotate(-3deg);
+}
+.Clientlogos{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    border-top: 2px solid #DEC9FA;
+    padding-top: 30px;
+}
+.Clientlogos div{
+    width: 151px;
+    height: 30px;
+    margin: 10px 20px;
+}
+.Clientlogos div img{
+    
+    height: 100%;
+    display: block;
+}
+/* -------------------end Testimonial section style--------------------- */
+/* -------------------start sign in section style--------------------- */
+
+.sign-in{
+    margin-top: 100px;
+    padding-bottom: 30px;
+}
+.sign-in .container{
+    display: flex;
+    flex-wrap: wrap;
+}
+.left-sign-in{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.left-sign-in h2{
+    font-size: 36px;
+}
+.trust-line{
+    margin-top: 30px;
+    color: #8989A2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+}
+.trust-line span{
+    display: inline-block;
+    margin: 0 10px;
+    width: 144px;
+    height: 1px;
+    background-color: #8989A2;
+}
+.grid-logos div{
+  margin-top: 20px;
+}
+.grid-logos{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 50px;
+}
+.right-sign-in{
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+.right-sign-in form{
+    width: 300px;
+    background-color: #FFFFFF;
+    text-align: center;
+    margin: auto;
+    padding-top: 20px ;
+    padding-bottom: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+    z-index: 2;
+}
+.uderform{
+    width: 350px;
+    height: 100%;
+    background-color: #F9F0FF;
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    transform: translate(-50%);
+    -webkit-transform: translate(-50%);
+    -moz-transform: translate(-50%);
+    -ms-transform: translate(-50%);
+    -o-transform: translate(-50%);
+}
+.right-sign-in form h2{
+    font-size: 21px;
+    font-weight: bold;
+}
+.right-sign-in form div{
+    margin-top: 13px;
+}
+.right-sign-in form div input{
+   width: 100%;
+   padding: 8px;
+   border: none;
+   border: 1px solid #8989A2;
+   outline: none;
+   border-radius: 3px;
+   -webkit-border-radius: 3px;
+   -moz-border-radius: 3px;
+   -ms-border-radius: 3px;
+   -o-border-radius: 3px;
+}
+.start-trial-btn button{
+    background-color: #722ED1;
+    color: #ffff;
+    border: none;
+    border-radius: 3px;
+    -webkit-border-radius: 3px;
+    -moz-border-radius: 3px;
+    -ms-border-radius: 3px;
+    -o-border-radius: 3px;
+    width: 100%;
+    padding: 8px 0;
+    font-size: 14px;
+}
+.sign-google-btn button{
+    width: 200px;
+    margin: auto;
+    padding:8px 0 ;
+    background-color: rgb(36, 139, 223);
+    color: #fff;
+    border: none;
+   
+}
+.sign-google-btn button i{
+   margin-right: 10px;
+}
+.form-line {
+    height: 0.5px;
+    background-color: #8989A2;
+    margin-top: 20px !important;
+}
+.have-account p{
+    padding: 0;
+    padding-top: 10px;
+    font-size: 14px;
+}
+/* -------------------end sign in section style--------------------- */
+
+
+
+/* ---------------------------end main style------------------------ */
+
+
+/*---------------------------start footer style--------------------  */
+
+footer{
+    margin-top: 150px;
+   
+}
+footer .footer-flex{
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+.footer-out-links{
+    width: 200px;
+}
+.footer-out-links p{
+    font-size: 12px;
+    color: #160637;
+}
+.footer-social-liks .twittericon ,
+.footer-social-liks .instaico 
+{
+    margin-left: 10px; 
+}
+.footer-links{
+    width: 150px;
+}
+.footer-links h3
+,.Newsletter-form h3{
+    font-size: 14px;
+    font-weight: bold;
+    
+
+}
+.footer-links ul{
+    list-style: none;
+}
+.footer-links ul li a{
+    text-decoration: none;
+    color: #160637;
+    font-size: 12px;
+    margin-top: 10px;
+    display: block;
+}
+
+.footer-out-links .footer-links{
+    margin-top: 30px;
+}
+.Newsletter-form div{
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.231);
+    
+}
+.Newsletter-form div input{
+    outline: none;
+    border: none;
+    padding: 10px 20px;
+    width: 130px;
+    
+}
+.Newsletter-form div button{
+    border: none;
+    background-color: transparent;
+    color: var(--mainColor);
+    margin-right: 10px;
+}
+.copy-rightes{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* ----------------------media----------------------- */
+/* mobile media */
+
+@media (max-width:840px){
+    header nav .menu{
+        display: none;
+    }
+    .menubtn{
+        display: block;
+    }
+    .col-6{
+        width: 100%;
+    }
+    .right-hero-side{
+        margin-top: 100px;
+    }
+    .left-hero-side h1{
+        font-size: 35px;
+    }
+    
+    .left-hero-side .left-side-info{
+        font-size: 13px;
+    }
+    .hero-btns .start-free-btn,
+    .hero-btns .learn-more-btn
+    {
+    padding: 9px 25px;
+    font-size: 12px;
+    }
+    .why-Qubly-header{
+        width: 80%;
+    }
+    .why-Qubly-header .WhyQubly-title{
+        font-size: 20px;
+        
+    }
+    .data-title{
+        font-size: 23px !important;
+    }
+    .why-Qubly-flex div{
+        margin: auto;
+        margin-top: 50px;
+    }
+    .product-logos,.right-Engineering-side{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .product-info,.left-Engineering-side{
+        align-items: center;
+        margin-top: 30px;
+    }
+    .Testimonial-paragraph{
+       width: 100%;
+    }
+    .left-sign-in h2{
+        font-size: 26px;
+    }
+    .trust-line{
+        font-size: 12px;
+    }
+    .right-sign-in form{
+        margin-top: 50px;
+    }
+    .uderform{
+        top: 20%;
+    }
+    .footer-out-links{
+        width: 100%;
+        margin: auto;
+        text-align: center;
+    }
+    .footer-links,.Newsletter-form{
+        margin-top: 30px;
+    }
+   .footer-flex{
+    justify-content: center;
+   }
+}
+
+
+/* ipad media */
+@media (min-width:841px) and (max-width:1200px){
+    .right-hero-side .right-img{
+       width: 100%;
+       height: 100%;
+    }
+    .why-Qubly-flex div{
+        margin: auto;
+        margin-top: 50px;
+    }
+    .product-info,.product-logos{
+        width: 100%;
+        margin: auto;
+    }
+    .product-info ,.left-Engineering-side{
+        align-items: center;
+        margin-top: 30px;
+    }
+    .product-logos ,.right-Engineering-side{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .left-sign-in h2{
+        font-size: 30px;
+    }
+    .trust-line{
+        font-size: 12px;
+    }
+    .footer-out-links{
+        width: 100%;
+        margin: auto;
+        text-align: center;
+    }
+    .footer-links,.Newsletter-form{
+        margin-top: 30px;
+    }
+    .Newsletter-form{
+        margin-left: 20px;
+    }
+}
+
+/* desktop media */
+@media (min-width:1201px){
+ 
+    .Newsletter-form{
+        margin-left: 20px;
+    }
+}
